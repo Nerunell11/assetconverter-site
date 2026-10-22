@@ -1,7 +1,7 @@
 # AssetConverter プライバシーポリシー
 
-制定日: 2026年10月23日
-最終改定日: 2026年10月23日
+- 制定日: 2026年10月23日
+- 最終改定日: 2026年10月23日
 
 AssetConverter(以下「本アプリ」)は、ゲーム用の 2D 画像・テクスチャを変換するための Windows
 アプリケーションです。このポリシーでは、本アプリが扱う情報と、その保存場所・送信の有無を説明します。
@@ -92,8 +92,8 @@ Microsoft のパートナー センターを通じて、その報告を集計し
 
 # AssetConverter Privacy Policy
 
-Effective date: October 23, 2026
-Last updated: October 23, 2026
+- Effective date: October 23, 2026
+- Last updated: October 23, 2026
 
 AssetConverter ("the app") is a Windows application for converting 2D images and textures for
 games. This policy explains what information the app handles, where it is stored, and whether it
