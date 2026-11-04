@@ -1,7 +1,7 @@
 # AssetConverter プライバシーポリシー
 
 - 制定日: 2026年10月23日
-- 最終改定日: 2026年10月28日
+- 最終改定日: 2026年11月4日
 
 AssetConverter(以下「本アプリ」)は、ゲーム用の 2D 画像・テクスチャを変換するための Windows
 アプリケーションです。このポリシーでは、本アプリが扱う情報と、その保存場所・送信の有無を説明します。
@@ -40,7 +40,7 @@ Microsoft Store が更新確認のために扱う情報です。本アプリが�
 
 このほか、利用者が操作したときに限り、次のファイルを利用者の指定した場所に作成します。
 
-- 画像ごとのピボットや 9-slice の設定(画像の隣の `<画像名>.sprite.ini`)
+- 画像全体と画像内パーツごとの名前・矩形・ピボット・9-slice の設定(画像の隣の `<画像名>.sprite.ini`)
 - プロジェクトファイル(`.acproj`)、結果の CSV、ログファイル
 
 ### 異常終了の記録について
@@ -101,7 +101,7 @@ Microsoft のパートナー センターを通じて、その報告を集計し
 # AssetConverter Privacy Policy
 
 - Effective date: October 23, 2026
-- Last updated: October 28, 2026
+- Last updated: November 4, 2026
 
 AssetConverter ("the app") is a Windows application for converting 2D images and textures for
 games. This policy explains what information the app handles, where it is stored, and whether it
@@ -142,7 +142,7 @@ They are stored in:
 
 In addition, only when you ask for it, the app creates these files where you choose:
 
-- Per-image pivot and 9-slice settings (`<image name>.sprite.ini` next to the image)
+- Per-image and per-part names, rectangles, pivot and 9-slice settings (`<image name>.sprite.ini` next to the image)
 - Project files (`.acproj`), result CSV files and log files
 
 ### About crash records
