@@ -1,7 +1,7 @@
 # AssetConverter プライバシーポリシー
 
 - 制定日: 2026年10月23日
-- 最終改定日: 2026年11月4日
+- 最終改定日: 2026年12月4日
 
 AssetConverter(以下「本アプリ」)は、ゲーム用の 2D 画像・テクスチャを変換するための Windows
 アプリケーションです。このポリシーでは、本アプリが扱う情報と、その保存場所・送信の有無を説明します。
@@ -27,21 +27,17 @@ Microsoft Store が更新確認のために扱う情報です。本アプリが�
 
 | 内容 | 含まれる情報 | 保持 |
 |---|---|---|
-| 設定 (`settings.ini`) | 選んだプリセットやオプション、出力先フォルダのパス、出力ファイル名のテンプレート、Store 更新確認の設定 | 設定を変えると上書き |
-| ユーザープリセット (`presets.ini`) | 利用者が保存したプリセットの名前と設定値 | 利用者が削除するまで |
+| 設定 (`settings.ini`) | 選んだプリセットやオプション (パレット量子化の色数を含む)、出力先フォルダのパス、出力ファイル名のテンプレート、VRAM・ファイル容量の予算値、パイプライングラフ (ノードの設定と画面上の配置、アトラス・パックの出力ファイル名やパス)、Store 更新確認の設定 | 設定を変えると上書き |
+| ユーザープリセット (`presets.ini`) | 利用者が保存したプリセットの名前と設定値 (パレット量子化の色数を含む) | 利用者が削除するまで |
 | 差分ビルドのキャッシュ (`build-cache.tsv`) | 出力ファイルのパス、入力ファイルの大きさ・更新日時・内容から計算した値 | 差分ビルドを使ったとき更新 |
 | 異常終了の記録 (`crashes` フォルダ) | 本アプリが異常終了したときの、プログラムの状態の記録(ミニダンプ)と終了理由 | 新しいものから 10 件まで。それより古いものは自動で削除 |
 
-保存場所は次のとおりです。
-
-- Microsoft Store から入手した場合:
-  `%LOCALAPPDATA%\Packages\<パッケージ名>\LocalCache\Local\AssetConverter`
-- それ以外の方法で入手した場合: `%LOCALAPPDATA%\AssetConverter`
+保存場所は、入手方法によらず `%LOCALAPPDATA%\AssetConverter` です。
 
 このほか、利用者が操作したときに限り、次のファイルを利用者の指定した場所に作成します。
 
 - 画像全体と画像内パーツごとの名前・矩形・ピボット・9-slice の設定(画像の隣の `<画像名>.sprite.ini`)
-- プロジェクトファイル(`.acproj`)、結果の CSV、ログファイル
+- プロジェクトファイル(`.acproj`。VRAM・ファイル容量の予算値を含む)、結果の CSV、ログファイル
 
 ### 異常終了の記録について
 
@@ -72,9 +68,8 @@ Microsoft のパートナー センターを通じて、その報告を集計し
 
 ## 5. 情報の削除
 
-- **Microsoft Store から入手した場合**: 本アプリをアンインストールすると、第3節の情報はすべて
-  削除されます。
-- **それ以外の方法で入手した場合**: `%LOCALAPPDATA%\AssetConverter` フォルダを削除してください。
+第3節の情報は、本アプリをアンインストールしても削除されません(Microsoft Store から入手した場合も
+同じです)。不要になったら `%LOCALAPPDATA%\AssetConverter` フォルダを削除してください。
 
 利用者が指定した場所に作成したファイル(第3節の最後に挙げたもの、変換結果)は、アンインストール
 しても削除されません。不要であれば利用者ご自身で削除してください。
@@ -101,7 +96,7 @@ Microsoft のパートナー センターを通じて、その報告を集計し
 # AssetConverter Privacy Policy
 
 - Effective date: October 23, 2026
-- Last updated: November 4, 2026
+- Last updated: December 4, 2026
 
 AssetConverter ("the app") is a Windows application for converting 2D images and textures for
 games. This policy explains what information the app handles, where it is stored, and whether it
@@ -129,21 +124,17 @@ anywhere.
 
 | What | Contains | Kept |
 |---|---|---|
-| Settings (`settings.ini`) | Selected preset and options, output folder path, output file name template, Store update-check preference | Overwritten when you change settings |
-| User presets (`presets.ini`) | Names and values of presets you saved | Until you delete them |
+| Settings (`settings.ini`) | Selected preset and options (including the palette-quantization color count), output folder path, output file name template, VRAM and file-size budget values, pipeline graph (node settings and on-screen layout, atlas and pack output file names or paths), Store update-check preference | Overwritten when you change settings |
+| User presets (`presets.ini`) | Names and values of presets you saved (including the palette-quantization color count) | Until you delete them |
 | Incremental build cache (`build-cache.tsv`) | Output file paths; size, modification time and a value computed from the contents of input files | Updated when incremental builds are used |
 | Crash records (`crashes` folder) | A record of the program state when the app terminated abnormally (minidump), and the reason | The newest 10; older ones are deleted automatically |
 
-They are stored in:
-
-- If you installed the app from the Microsoft Store:
-  `%LOCALAPPDATA%\Packages\<package name>\LocalCache\Local\AssetConverter`
-- Otherwise: `%LOCALAPPDATA%\AssetConverter`
+They are stored in `%LOCALAPPDATA%\AssetConverter`, however you installed the app.
 
 In addition, only when you ask for it, the app creates these files where you choose:
 
 - Per-image and per-part names, rectangles, pivot and 9-slice settings (`<image name>.sprite.ini` next to the image)
-- Project files (`.acproj`), result CSV files and log files
+- Project files (`.acproj`, including VRAM and file-size budget values), result CSV files and log files
 
 ### About crash records
 
@@ -178,9 +169,9 @@ the app.
 
 ## 5. Deleting information
 
-- **If you installed the app from the Microsoft Store**: uninstalling the app deletes all the
-  information listed in section 3.
-- **Otherwise**: delete the `%LOCALAPPDATA%\AssetConverter` folder.
+The information listed in section 3 is not deleted when you uninstall the app (this is also the
+case if you installed it from the Microsoft Store). Delete the `%LOCALAPPDATA%\AssetConverter`
+folder if you no longer need it.
 
 Files created where you chose (those listed at the end of section 3, and conversion results) are
 not deleted when you uninstall the app. Please delete them yourself if you no longer need them.
